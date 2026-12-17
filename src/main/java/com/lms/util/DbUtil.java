@@ -10,6 +10,7 @@ public class DbUtil {
 	private static final String username = "root";
 	private static final String password = "imran2101";
 	
+	
 	static {
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
